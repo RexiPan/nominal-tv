@@ -1,13 +1,13 @@
-<p align="center"><img src="screenshots/guide.jpg" alt="The Meridian TV guide" width="860"></p>
+<p align="center"><img src="screenshots/guide.jpg" alt="The Nominal.TV TV guide" width="860"></p>
 
-<h1 align="center">Meridian</h1>
+<h1 align="center">Nominal.TV</h1>
 <p align="center"><b>All your channels, on every screen.</b><br>
 A fast, calm TV guide and player for LG and Hisense TVs, made for the remote.</p>
-<p align="center"><a href="https://meridian.rexipan.com">meridian.rexipan.com</a></p>
+<p align="center"><a href="https://nominal.tv">nominal.tv</a></p>
 
 ---
 
-## What Meridian does
+## What Nominal.TV does
 
 | | |
 |---|---|
@@ -35,17 +35,21 @@ Real screens from the app, with made-up channels and programmes.
 ## Where it runs
 
 - **LG webOS**: an installed app that updates itself with signed releases. Older webOS 4 sets have their own build.
-- **Hisense VIDAA**: runs from [meridian.rexipan.com](https://meridian.rexipan.com) as a TV app, so every update arrives the moment it is published.
+- **Hisense VIDAA**: runs from [nominal.tv](https://nominal.tv) as a TV app, so every update arrives the moment it is published.
 
 ## Private by design
 
-- **No account needed.** Meridian works fully without one; an account only adds sync between TVs.
+- **No account needed.** Nominal.TV works fully without one; an account only adds sync between TVs.
 - **Encrypted on the TV.** Your settings are locked with your password before they leave the TV.
 - **The minimum about you.** No names, no stored e-mail addresses, no TV names or IP addresses.
-- **Your provider, your streams.** Meridian provides no channels: it plays your own provider's playlist.
+- **Your provider, your streams.** Nominal.TV provides no channels: it plays your own provider's playlist.
+
+## Terms and privacy
+
+[Terms of use](https://nominal.tv/legal/terms/) · [Privacy](https://nominal.tv/legal/privacy/) · [Compatibility](https://nominal.tv/legal/compatibility/) · [Accessibility](https://nominal.tv/legal/accessibility/) · [Support](https://nominal.tv/legal/support/)
 
 ## About this repository
 
-This is Meridian's public page. The app's source code is private. Meridian is an independent, original TV app.
+This is Nominal.TV's public page. The app's source code is private. Nominal.TV is an independent, original TV app.
 
 © 2026 RexiPan. All rights reserved; see [LICENSE](LICENSE).
